@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbeitszeit – Anleitung</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5f5f5a; --accent:#2e6b4f; --card:#ffffff; --line:#e4e4de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151514; --fg:#ececea; --muted:#a7a7a1; --accent:#7cc4a0; --card:#1f1f1d; --line:#33332f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.1rem 4rem; }
+  h1 { font-size: 1.8rem; margin: .5rem 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.2rem 0 .5rem; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+  p, li { margin: .35rem 0; }
+  .lead { color: var(--muted); margin-top: 0; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1.1rem; margin: 1rem 0; }
+  .btn { display:inline-block; background: var(--accent); color: var(--bg); padding: .6rem 1.1rem; border-radius: 999px; text-decoration:none; font-weight:600; }
+  a { color: var(--accent); }
+  nav ol { padding-left: 1.2rem; columns: 2; column-gap: 2rem; }
+  @media (max-width: 520px) { nav ol { columns: 1; } }
+  small, .muted { color: var(--muted); }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; font-size: .9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Arbeitszeit</h1>
+<p class="lead">Anleitung zur App für die eigene Arbeitszeiterfassung. Testversion (Beta).</p>
+
+<div class="box">
+  <p><a class="btn" href="https://github.com/Soil58/Arbeitszeit-Download/releases/latest">App herunterladen</a></p>
+  <p class="muted">Für Android-Handys. Du brauchst kein Konto.</p>
+</div>
+
+<nav>
+<ol>
+  <li><a href="#installieren">Installieren</a></li>
+  <li><a href="#einrichten">Einrichten</a></li>
+  <li><a href="#stempeln">Ein- und ausstempeln</a></li>
+  <li><a href="#nachtragen">Zeiten nachtragen</a></li>
+  <li><a href="#abwesenheit">Urlaub, krank, Fortbildung</a></li>
+  <li><a href="#dienstplan">Dienstplan importieren</a></li>
+  <li><a href="#konto">Zeitkonto und Übersicht</a></li>
+  <li><a href="#stundenzettel">Stundenzettel</a></li>
+  <li><a href="#widget">Widget und Erinnerungen</a></li>
+  <li><a href="#sicherung">Datensicherung</a></li>
+  <li><a href="#updates">Updates</a></li>
+  <li><a href="#feedback">Feedback und Hilfe</a></li>
+</ol>
+</nav>
+
+<h2 id="installieren">1. Installieren</h2>
+<ol>
+  <li>Öffne auf dem Handy den Link <a href="https://github.com/Soil58/Arbeitszeit-Download/releases/latest">App herunterladen</a>.</li>
+  <li>Tippe unter „Assets“ auf die Datei <b>Arbeitszeit-…apk</b>. Sie wird heruntergeladen.</li>
+  <li>Öffne die Datei (z. B. über die Benachrichtigung oder den Ordner „Downloads“).</li>
+  <li>Android fragt beim ersten Mal, ob dein Browser Apps installieren darf. Tippe auf „Einstellungen“ und erlaube es für diese Quelle.</li>
+  <li>Tippe auf „Installieren“. Falls Google Play Protect warnt: „Trotzdem installieren“. Die App ist nicht im Play Store, deshalb kennt Google sie nicht.</li>
+</ol>
+
+<h2 id="einrichten">2. Einrichten</h2>
+<p>Beim ersten Start führt dich die <b>Ersteinrichtung</b> durch die wichtigsten Angaben. Jeder Schritt lässt sich überspringen.</p>
+<ul>
+  <li><b>Name</b> im Format „Nachname, Vorname“, so wie auf dem Stundenzettel.</li>
+  <li><b>Wochenstunden</b> laut Vertrag, z. B. 39 oder 19,5.</li>
+  <li><b>Arbeitstage</b>: Die Stunden werden gleichmäßig auf diese Tage verteilt. Unterschiedliche Zeiten je Tag trägst du später unter „Einstellungen“ → „Wochenvorlage“ ein, oder du importierst den Dienstplan.</li>
+  <li><b>Erfassung ab</b>: Ab diesem Tag rechnet die App dein Zeitkonto. Dazu der <b>Kontostand zu Beginn</b>, z. B. der Übertrag vom letzten Stundenzettel.</li>
+  <li><b>Urlaubstage</b> pro Jahr (bei 5-Tage-Woche meist 30).</li>
+  <li><b>Datensicherung</b>: einen Ordner wählen (siehe <a href="#sicherung">Datensicherung</a>).</li>
+</ul>
+<p>Alles kannst du später unter <b>Einstellungen</b> ändern. Dort kannst du die Ersteinrichtung auch erneut starten. Hast du mitten im Jahr angefangen, trage dort zusätzlich dein <b>Eintrittsdatum</b> ein.</p>
+
+<h2 id="stempeln">3. Ein- und ausstempeln</h2>
+<ul>
+  <li>Auf <b>Heute</b> tippst du auf den großen Knopf zum Einstempeln. Die Zeit läuft dann sichtbar mit.</li>
+  <li>Für eine <b>Pause</b> gibt es einen eigenen Knopf. Trägst du keine Pause ein, zieht die App ab 6:30 h Anwesenheit automatisch 30 Minuten ab.</li>
+  <li>Den <b>Arbeitsort</b> (z. B. Kita oder unterwegs) wählst du vor dem Einstempeln.</li>
+  <li>Zum Ausstempeln tippst du wieder auf den großen Knopf.</li>
+</ul>
+
+<h2 id="nachtragen">4. Zeiten nachtragen oder korrigieren</h2>
+<p>Einstempeln vergessen? Öffne <b>Verlauf</b>, tippe auf den Tag und trage Kommen, Gehen und Pausen ein oder ändere sie. Dort kannst du auch eine <b>Notiz</b> zum Tag schreiben, z. B. warum es länger wurde.</p>
+
+<h2 id="abwesenheit">5. Urlaub, krank, Fortbildung</h2>
+<p>Auf <b>Heute</b> oder im Tag unter <b>Verlauf</b> wählst du die Abwesenheit, z. B. Urlaub, krank, Regenerationstag oder Fortbildung. Die App schreibt dir dafür die passende Zeit gut. Fortbildungen und Seminare zählen als Arbeitszeit. Eine Liste aller Abwesenheiten des Jahres findest du unter <b>Übersicht</b>.</p>
+
+<h2 id="dienstplan">6. Dienstplan importieren</h2>
+<ol>
+  <li>Öffne den Dienstplan (PDF), z. B. aus dem Intranet oder der Mail.</li>
+  <li>Tippe auf <b>Teilen</b> und wähle <b>Arbeitszeit</b>. Alternativ: Tab <b>Dienstplan</b> → <b>Importieren</b>.</li>
+  <li>Die App sucht <b>nur deine eigene Zeile</b> (über deinen Namen) und zeigt dir die Tage zur Kontrolle.</li>
+  <li>Steht im Plan „A“ (Abwesenheit), fragt die App nach dem Grund.</li>
+  <li>Mit <b>Übernehmen</b> gelten die geplanten Zeiten als Soll für diese Tage.</li>
+</ol>
+<p class="muted">Frühere Stundenzettel kannst du unter „Einstellungen“ → „Frühere Stundenzettel übernehmen“ als PDF, Tabelle oder Foto einlesen.</p>
+
+<h2 id="konto">7. Zeitkonto und Übersicht</h2>
+<p>Auf <b>Heute</b> siehst du dein aktuelles Zeitkonto (Plus- oder Minusstunden). Unter <b>Übersicht</b> findest du Monate, Urlaub und Regenerationstage. Die App warnt, wenn du an die Grenzen des Zeitkontos kommst, mehr als 10 Stunden arbeitest oder die Ruhezeit von 11 Stunden unterschreitest.</p>
+
+<h2 id="stundenzettel">8. Stundenzettel</h2>
+<p>Unter <b>Verlauf</b> tippst du beim Monat auf <b>Teilen / Mailen</b> oder <b>Drucken</b>. Die App erstellt den Stundenzettel als PDF, auf Wunsch mit deiner Unterschrift. Du entscheidest selbst, an wen er geht.</p>
+
+<h2 id="widget">9. Widget und Erinnerungen</h2>
+<ul>
+  <li><b>Widget</b>: Halte auf dem Startbildschirm deines Handys einen freien Platz gedrückt → „Widgets“ → „Arbeitszeit“. Damit stempelst du, ohne die App zu öffnen.</li>
+  <li><b>Erinnerungen</b>: Unter „Einstellungen“ → „Erinnerungen“ kann dich die App ans Ein- und Ausstempeln erinnern, nach Dienstplan oder nach eigenen Zeiten.</li>
+</ul>
+
+<h2 id="sicherung">10. Datensicherung</h2>
+<p>Deine Daten liegen nur auf deinem Handy. Damit sie bei einem Defekt oder Handywechsel nicht verloren gehen:</p>
+<ol>
+  <li>Öffne <b>Einstellungen</b> → <b>Datensicherung</b> → <b>Ordner wählen</b>.</li>
+  <li>Wähle einen Ordner. Am sichersten ist ein <b>Cloud-Ordner</b> (z. B. Google Drive, OneDrive, Nextcloud), dann liegt die Sicherung nicht nur auf dem Handy.</li>
+  <li>Die App legt dort jeden Tag eine Datei <i>Arbeitszeit-Sicherung-Datum.zip</i> ab und behält die letzten 30.</li>
+</ol>
+<p><b>Wiederherstellen</b> (z. B. auf einem neuen Handy): App installieren → „Einstellungen“ → „Sicherung wiederherstellen“ → neueste Datei wählen. Achtung: Die Daten in der App werden dabei durch die Sicherung ersetzt.</p>
+
+<h2 id="updates">11. Updates</h2>
+<p>Die App schaut beim Start nach, ob es eine neue Version gibt, und zeigt dann einen Hinweis auf <b>Heute</b>. Tippe auf „Herunterladen“, öffne die Datei und tippe auf „Installieren“. Deine Daten bleiben erhalten.</p>
+
+<h2 id="feedback">12. Feedback und Hilfe</h2>
+<p>Fehler gefunden oder eine Idee? Tippe auf <b>Heute</b> auf <b>Feedback</b>. Es öffnet sich deine Mail-App mit einer vorbereiteten Mail. Oder schreib direkt an <a href="mailto:feedback@tejkl.app">feedback@tejkl.app</a>.</p>
+<p>Fragen zu Pausen, Urlaub, Krankheit oder Zeitkonto beantwortet der Tab <b>FAQ</b> in der App, mit Quelle zum Nachlesen.</p>
+
+<div class="box">
+  <p><b>Bitte beachten:</b> Das ist eine Testversion. Erfasse deine Zeiten zur Sicherheit vorerst weiter wie bisher.</p>
+</div>
+
+<footer>
+  <p>Privates, nicht-kommerzielles Projekt von Philip Tejkl. Nicht vom Arbeitgeber und nicht vom Betriebsrat. Alle Angaben ohne Gewähr; maßgeblich sind Tarifvertrag, Betriebsvereinbarung und Arbeitszeitgesetz.</p>
+  <p><a href="https://github.com/Soil58/Arbeitszeit-Download/blob/main/LICENSE">Nutzungsbedingungen</a> · Impressum: Philip Tejkl, <a href="mailto:impressum@tejkl.app">impressum@tejkl.app</a></p>
+  <p>Datenschutz: Diese Seite wird von GitHub Pages (GitHub Inc., USA) bereitgestellt; GitHub verarbeitet dabei technisch bedingt deine IP-Adresse. Die Seite selbst setzt keine Cookies und nutzt keine Statistik.</p>
+</footer>
+</main>
+</body>
+</html>
