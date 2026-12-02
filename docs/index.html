@@ -50,7 +50,7 @@
   <li><a href="#dienstplan">Dienstplan importieren</a></li>
   <li><a href="#konto">Zeitkonto und Auswertung</a></li>
   <li><a href="#stundenzettel">Stundenzettel</a></li>
-  <li><a href="#widget">Widget und Erinnerungen</a></li>
+  <li><a href="#widget">Widget, Erinnerungen und NFC-Tag</a></li>
   <li><a href="#sicherung">Datensicherung</a></li>
   <li><a href="#updates">Updates</a></li>
   <li><a href="#feedback">Feedback und Hilfe</a></li>
@@ -79,7 +79,7 @@
   <li><b>Über dich &amp; Arbeitszeit</b>: Name, Wochenstunden, Wochenvorlage (Zeiten je Wochentag)</li>
   <li><b>Zeitkonto &amp; Urlaub</b>: Erfassung ab, Kontostand zu Beginn, Eintrittsdatum, Urlaubs-, Regenerations- und Umwandlungstage</li>
   <li><b>Anzeige</b>: Zeiten als 7:30 oder 7,50, hell oder dunkel</li>
-  <li><b>Erinnerungen &amp; Widgets</b></li>
+  <li><b>Erinnerungen, Widgets &amp; NFC</b>: Erinnerungen ans Stempeln, Widgets, NFC-Tag beschreiben</li>
   <li><b>Stundenzettel &amp; Import</b>: Unterschrift, frühere Stundenzettel übernehmen</li>
   <li><b>Datensicherung &amp; Sicherheit</b>: Sicherungsordner, Wiederherstellen, App-Sperre</li>
   <li><b>App, Updates &amp; Feedback</b>: Version, nach Updates suchen, Ersteinrichtung erneut starten</li>
@@ -104,6 +104,7 @@
   <li>Den <b>Ort</b> (z. B. Kita oder unterwegs) wählst du mit dem Knopf „Ort“ unter dem großen Knopf.</li>
   <li>Für eine <b>Pause</b> tippst du auf „Pause starten“ und danach auf „Pause beenden“. Trägst du keine Pause ein, zieht die App ab 6:30 h Anwesenheit automatisch 30 Minuten ab.</li>
   <li>Zum Ausstempeln tippst du wieder auf den großen Knopf.</li>
+  <li>Noch schneller geht es mit dem <a href="#widget">Widget oder einem NFC-Tag</a> am Eingang.</li>
 </ul>
 
 <h2 id="nachtragen">5. Zeiten nachtragen oder korrigieren</h2>
@@ -134,7 +135,14 @@
 <h2 id="widget">10. Widget und Erinnerungen</h2>
 <ul>
   <li><b>Widget</b>: Halte auf dem Startbildschirm deines Handys einen freien Platz gedrückt → „Widgets“ → „Arbeitszeit“. Es gibt zwei: <b>Stempeln</b> (klein) und <b>Stempeln mit Ort</b> (mit Pause und Ort). Damit stempelst du, ohne die App zu öffnen.</li>
-  <li><b>Erinnerungen</b>: Unter ⋮ → „Einstellungen“ → „Erinnerungen &amp; Widgets“ kann dich die App ans Ein- und Ausstempeln erinnern, nach Dienstplan oder nach eigenen Zeiten.</li>
+  <li><b>Erinnerungen</b>: Unter ⋮ → „Einstellungen“ → „Erinnerungen, Widgets &amp; NFC“ kann dich die App ans Ein- und Ausstempeln erinnern, nach Dienstplan oder nach eigenen Zeiten.</li>
+  <li><b>NFC-Tag</b>: Ein kleiner Aufkleber am Eingang, an den du dein <b>entsperrtes</b> Handy hältst. Die App stempelt dann, ohne dass du sie öffnen musst. Geeignet sind Tags vom Typ NTAG213, NTAG215 oder NTAG216.
+    <ol>
+      <li>⋮ → „Einstellungen“ → „Erinnerungen, Widgets &amp; NFC“ → Abschnitt „NFC-Tag“.</li>
+      <li>Wählen, was der Tag tun soll: <b>Umschalten</b> (erstes Antippen ein, nächstes aus), <b>Nur einstempeln</b> oder <b>Nur ausstempeln</b>.</li>
+      <li>„Tag beschreiben“ tippen und den Tag an die Rückseite des Handys halten, bis „Tag ist fertig“ erscheint.</li>
+    </ol>
+    Ein beschriebener Tag funktioniert für alle, die die App haben. Nach jedem Antippen vibriert das Handy und zeigt eine Meldung mit <b>Rückgängig</b>. Tippst du einen Umschalt-Tag innerhalb von 5 Minuten zweimal an, zählt das zweite Mal nicht. Achtung beim Wechsel zwischen Bereichen: Bist du schon eingestempelt, stempelt dich ein Umschalt-Tag aus. Den Tag nicht direkt auf Metall kleben.</li>
 </ul>
 
 <h2 id="sicherung">11. Datensicherung</h2>
@@ -148,7 +156,8 @@
 <p>Im selben Bereich kannst du die <b>App-Sperre</b> einschalten. Dann fragt die App beim Öffnen nach PIN, Muster oder Fingerabdruck deines Handys.</p>
 
 <h2 id="updates">12. Updates</h2>
-<p>Die App schaut beim Start nach, ob es eine neue Version gibt, und zeigt dann einen Hinweis auf <b>Heute</b>. Tippe auf „Herunterladen“, öffne die Datei und tippe auf „Installieren“. Deine Daten bleiben erhalten. Selbst nachsehen kannst du unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“.</p>
+<p>Die App schaut beim Start nach, ob es eine neue Version gibt, und zeigt dann einen Hinweis auf <b>Heute</b>. Tippe auf „Jetzt aktualisieren“ und bestätige die Installation. Deine Daten bleiben erhalten. Beim ersten Mal fragt Android, ob die App Updates installieren darf. Das einmal erlauben.</p>
+<p><b>Einmalig beim Wechsel auf den neuen Signaturschlüssel (Dezember 2026):</b> Diese eine Version lässt sich nicht über die alte installieren. So gehst du vor: 1. ⋮ → „Einstellungen“ → „Datensicherung &amp; Sicherheit“ → <b>Jetzt sichern</b>. 2. Die alte App deinstallieren. 3. Die neue Version von der <a href="https://github.com/Soil58/Arbeitszeit-Download/releases/latest">Download-Seite</a> installieren. 4. In der neuen App die Sicherung wiederherstellen. Danach funktionieren Updates wieder normal. Selbst nachsehen kannst du unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“.</p>
 
 <h2 id="feedback">13. Feedback und Hilfe</h2>
 <p>Fehler gefunden oder eine Idee? Tippe auf <b>Heute</b> auf <b>Feedback</b> (oder unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“). Es öffnet sich deine Mail-App mit einer vorbereiteten Mail. Oder schreib direkt an <a href="mailto:feedback@tejkl.app">feedback@tejkl.app</a>.</p>
