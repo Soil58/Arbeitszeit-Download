@@ -69,7 +69,7 @@
 <h2 id="aufbau">2. So ist die App aufgebaut</h2>
 <p>Unten am Bildschirm gibt es drei Bereiche:</p>
 <ul>
-  <li><b>Heute</b>: Stempeln, Pause, Ort und Abwesenheit für heute, dein Zeitkonto und dein geplanter Dienst für heute (mit dem Link „Zum Dienstplan“).</li>
+  <li><b>Heute</b>: Stempeln, Pause, Ort und Abwesenheit für heute, die Wochenübersicht „Diese Woche“, dein Zeitkonto und dein geplanter Dienst für heute (mit dem Link „Zum Dienstplan“).</li>
   <li><b>Dienstplan</b>: Oben der Knopf <b>Dienstplan importieren</b>, darunter dein nächster Dienst und alle geplanten Tage. Tippe auf einen Tag, um ihn zu öffnen.</li>
   <li><b>Auswertung</b> mit zwei Reitern: <b>Verlauf</b> (Monat für Monat, Tage bearbeiten, Stundenzettel) und <b>Übersicht</b> (Urlaub, Regenerationstage, Krankheit und andere Abwesenheiten im Jahr).</li>
 </ul>
@@ -78,8 +78,8 @@
 <ul>
   <li><b>Über dich &amp; Arbeitszeit</b>: Name, Wochenstunden, Wochenvorlage (Zeiten je Wochentag)</li>
   <li><b>Zeitkonto &amp; Urlaub</b>: Erfassung ab, Kontostand zu Beginn, Eintrittsdatum, Urlaubs-, Regenerations- und Umwandlungstage</li>
-  <li><b>Anzeige</b>: Zeiten als 7:30 oder 7,50, hell oder dunkel</li>
-  <li><b>Erinnerungen, Widgets &amp; NFC</b>: Erinnerungen ans Stempeln, Widgets, NFC-Tag beschreiben</li>
+  <li><b>Anzeige</b>: Zeiten als 7:30 oder 7,50, Wochenübersicht ein/aus, hell oder dunkel</li>
+  <li><b>Erinnerungen, Widgets &amp; NFC</b>: Erinnerungen ans Stempeln, Widgets, NFC einschalten</li>
   <li><b>Stundenzettel &amp; Import</b>: Unterschrift, frühere Stundenzettel übernehmen</li>
   <li><b>Datensicherung &amp; Sicherheit</b>: Sicherungsordner, Wiederherstellen, App-Sperre</li>
   <li><b>App, Updates &amp; Feedback</b>: Version, nach Updates suchen, Ersteinrichtung erneut starten</li>
@@ -127,7 +127,8 @@
 <p class="muted">Frühere Stundenzettel kannst du unter ⋮ → „Einstellungen“ → „Stundenzettel &amp; Import“ → „Frühere Stundenzettel übernehmen“ als PDF, Tabelle oder Foto einlesen.</p>
 
 <h2 id="konto">8. Zeitkonto und Auswertung</h2>
-<p>Auf <b>Heute</b> siehst du dein aktuelles Zeitkonto (Plus- oder Minusstunden). Unter <b>Auswertung</b> findest du im Reiter <b>Verlauf</b> die einzelnen Monate und im Reiter <b>Übersicht</b> Urlaub, Regenerationstage und Krankheit im Jahr. Die App warnt, wenn du an die Grenzen des Zeitkontos kommst, mehr als 10 Stunden arbeitest oder die Ruhezeit von 11 Stunden unterschreitest.</p>
+<p>Auf <b>Heute</b> siehst du dein aktuelles Zeitkonto (Plus- oder Minusstunden). Unter <b>Auswertung</b> findest du im Reiter <b>Verlauf</b> die einzelnen Monate und im Reiter <b>Übersicht</b> Urlaub, Regenerationstage und Krankheit im Jahr. Darüber zeigt die Karte <b>Diese Woche</b>, wie viel du in dieser Woche schon gearbeitet hast, wie hoch dein Wochen-Soll ist und wie viel noch fehlt oder wie weit du darüber liegst, mit einem Balken. Das Soll kommt aus deinem Dienstplan; Feiertage, Urlaub und Krankheit sind schon abgezogen, so passt die Karte zum Zeitkonto. Zeit über dem Wochen-Soll ist Guthaben auf dem Zeitkonto. Wer die Karte nicht braucht, schaltet sie unter ⋮ → „Einstellungen“ → „Anzeige“ aus.</p>
+<p>Die App warnt, wenn du an die Grenzen des Zeitkontos kommst, mehr als 10 Stunden arbeitest oder die Ruhezeit von 11 Stunden unterschreitest.</p>
 
 <h2 id="stundenzettel">9. Stundenzettel</h2>
 <p>Unter <b>Auswertung</b> → <b>Verlauf</b> tippst du beim Monat auf <b>Teilen / Mailen</b> oder <b>Drucken</b>. Die App erstellt den Stundenzettel als PDF, auf Wunsch mit deiner Unterschrift. Die Unterschrift hinterlegst du unter ⋮ → „Einstellungen“ → „Stundenzettel &amp; Import“. Du entscheidest selbst, an wen der Stundenzettel geht.</p>
@@ -136,13 +137,7 @@
 <ul>
   <li><b>Widget</b>: Halte auf dem Startbildschirm deines Handys einen freien Platz gedrückt → „Widgets“ → „Arbeitszeit“. Es gibt zwei: <b>Stempeln</b> (klein) und <b>Stempeln mit Ort</b> (mit Pause und Ort). Damit stempelst du, ohne die App zu öffnen.</li>
   <li><b>Erinnerungen</b>: Unter ⋮ → „Einstellungen“ → „Erinnerungen, Widgets &amp; NFC“ kann dich die App ans Ein- und Ausstempeln erinnern, nach Dienstplan oder nach eigenen Zeiten.</li>
-  <li><b>NFC-Tag</b>: Ein kleiner Aufkleber am Eingang, an den du dein <b>entsperrtes</b> Handy hältst. Die App stempelt dann, ohne dass du sie öffnen musst. Geeignet sind Tags vom Typ NTAG213, NTAG215 oder NTAG216.
-    <ol>
-      <li>⋮ → „Einstellungen“ → „Erinnerungen, Widgets &amp; NFC“ → Abschnitt „NFC-Tag“.</li>
-      <li>Wählen, was der Tag tun soll: <b>Umschalten</b> (erstes Antippen ein, nächstes aus), <b>Nur einstempeln</b> oder <b>Nur ausstempeln</b>.</li>
-      <li>„Tag beschreiben“ tippen und den Tag an die Rückseite des Handys halten, bis „Tag ist fertig“ erscheint.</li>
-    </ol>
-    Ein beschriebener Tag funktioniert für alle, die die App haben. Nach jedem Antippen vibriert das Handy und zeigt eine Meldung mit <b>Rückgängig</b>. Tippst du einen Umschalt-Tag innerhalb von 5 Minuten zweimal an, zählt das zweite Mal nicht. Achtung beim Wechsel zwischen Bereichen: Bist du schon eingestempelt, stempelt dich ein Umschalt-Tag aus. Den Tag nicht direkt auf Metall kleben.</li>
+  <li><b>NFC-Tag</b>: Hängt am Eingang ein NFC-Tag für die Arbeitszeit (ein kleiner Aufkleber), halte dein <b>entsperrtes</b> Handy daran, meist mit der Mitte der Rückseite. Die App stempelt dann, ohne dass du sie öffnen musst: Das erste Antippen stempelt ein, das nächste aus. Danach vibriert das Handy, und eine Meldung mit <b>Rückgängig</b> erscheint. Tippst du innerhalb von 5 Minuten zweimal, zählt das zweite Mal nicht. Achtung beim Wechsel zwischen Bereichen: Bist du schon eingestempelt, stempelt dich ein weiterer Tag aus. NFC muss in den Handy-Einstellungen eingeschaltet sein. Die Tags richtet die zuständige Person ein und schützt sie mit einem Passwort, du musst dafür nichts tun.</li>
 </ul>
 
 <h2 id="sicherung">11. Datensicherung</h2>
