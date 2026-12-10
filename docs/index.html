@@ -46,7 +46,7 @@
   <li><a href="#einrichten">Einrichten</a></li>
   <li><a href="#stempeln">Ein- und ausstempeln</a></li>
   <li><a href="#nachtragen">Zeiten nachtragen</a></li>
-  <li><a href="#abwesenheit">Urlaub, krank, Fortbildung</a></li>
+  <li><a href="#abwesenheit">Urlaub, krank, Kind krank, Fortbildung</a></li>
   <li><a href="#dienstplan">Dienstplan importieren</a></li>
   <li><a href="#konto">Zeitkonto und Auswertung</a></li>
   <li><a href="#stundenzettel">Stundenzettel</a></li>
@@ -77,8 +77,8 @@
 <p>Alles Weitere findest du oben rechts hinter den <b>drei Punkten</b> (⋮): <b>FAQ</b>, <b>Anleitung</b>, <b>Einstellungen</b> und <b>Impressum</b>.</p>
 <p>Die <b>Einstellungen</b> sind eine Liste mit acht Bereichen. Tippe auf einen Bereich, um ihn zu öffnen:</p>
 <ul>
-  <li><b>Über dich &amp; Arbeitszeit</b>: Name, Wochenstunden, Wochenvorlage (Zeiten je Wochentag)</li>
-  <li><b>Zeitkonto &amp; Urlaub</b>: Erfassung ab, Kontostand zu Beginn, Eintrittsdatum, Urlaubs-, Regenerations- und Umwandlungstage, Resturlaub aus dem Vorjahr</li>
+  <li><b>Über dich &amp; Arbeitszeit</b>: Name, Arbeitsbereich, Wochenstunden, Wochenvorlage (Zeiten je Wochentag)</li>
+  <li><b>Zeitkonto &amp; Urlaub</b>: Erfassung ab, Kontostand zu Beginn, Eintrittsdatum, Urlaub, Regenerations- und Umwandlungstage (nur wenn sie für dich gelten), Resturlaub aus dem Vorjahr</li>
   <li><b>Anzeige</b>: Zeiten als 7:30 oder 7,50, Wochenübersicht ein/aus, hell oder dunkel</li>
   <li><b>Erinnerungen, Widgets &amp; NFC</b>: Erinnerungen ans Stempeln, Widgets, NFC einschalten</li>
   <li><b>Stundenzettel &amp; Import</b>: Unterschrift, frühere Stundenzettel übernehmen</li>
@@ -92,13 +92,24 @@
 <p>Beim ersten Start führt dich die <b>Ersteinrichtung</b> durch die wichtigsten Angaben. Jeder Schritt lässt sich überspringen.</p>
 <ul>
   <li><b>Name</b> im Format „Nachname, Vorname“, so wie auf dem Stundenzettel.</li>
+  <li><b>Arbeitsbereich</b>: Leitung, pädagogisches Personal, Küche, Hausmeister oder Verwaltung. Bei Leitung und pädagogischem Personal fragt die App zusätzlich, ob du die <b>SuE-Zulage</b> bekommst (steht auf der Gehaltsabrechnung). Siehe <a href="#arbeitsbereich">Was gilt für wen?</a></li>
   <li><b>Wochenstunden</b> laut Vertrag, z. B. 39 oder 19,5.</li>
   <li><b>Arbeitstage</b>: Die Stunden werden gleichmäßig auf diese Tage verteilt. Unterschiedliche Zeiten je Tag trägst du später unter ⋮ → „Einstellungen“ → „Über dich &amp; Arbeitszeit“ → „Wochenvorlage“ ein, oder du importierst den Dienstplan.</li>
   <li><b>Erfassung ab</b>: Ab diesem Tag rechnet die App dein Zeitkonto. Dazu der <b>Kontostand zu Beginn</b>, z. B. der Übertrag vom letzten Stundenzettel.</li>
-  <li><b>Urlaubstage</b> pro Jahr (bei 5-Tage-Woche meist 30).</li>
+  <li><b>Urlaubstage bei 5-Tage-Woche</b> (laut HTV 30). Arbeitest du an weniger Tagen, rechnet die App selbst um, z. B. 2 Tage pro Woche → 12 Urlaubstage. Die Arbeitstage zählt sie aus deiner Wochenvorlage.</li>
   <li><b>Datensicherung</b>: einen Ordner wählen (siehe <a href="#sicherung">Datensicherung</a>).</li>
 </ul>
 <p>Alles kannst du später in den <b>Einstellungen</b> ändern (siehe <a href="#aufbau">Aufbau</a>). Die Ersteinrichtung startest du erneut unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“. Hast du mitten im Jahr angefangen, trage unter „Zeitkonto &amp; Urlaub“ zusätzlich dein <b>Eintrittsdatum</b> ein.</p>
+<p>Wer die App schon vor diesem Update genutzt hat, wird nach dem Update einmal nach dem Arbeitsbereich gefragt. Ändern kannst du ihn jederzeit unter ⋮ → „Einstellungen“ → „Über dich &amp; Arbeitszeit“.</p>
+
+<h3 id="arbeitsbereich">Arbeitsbereich: Was gilt für wen?</h3>
+<p>Die App zeigt dir nur, was für deinen Bereich gilt. Zeitkonto, Pausen, Urlaub, Krankheit und Stundenzettel sind für alle gleich.</p>
+<ul>
+  <li><b>Leitung und pädagogisches Personal</b> (HTV, Teil Sozial- und Erziehungsdienst): <b>Regenerationstage</b> (2 pro Jahr bei 4–5 Arbeitstagen, 1 bei 2–3 Tagen, keiner bei 1 Tag). <b>Umwandlungstage</b> (bis zu 2 freie Tage statt der Zulage) nur, wenn du die <b>SuE-Zulage</b> bekommst. Dazu 30 Stunden im Jahr für Vorbereitung und Qualifizierung innerhalb der normalen Arbeitszeit (bei Teilzeit anteilig).</li>
+  <li><b>Küche</b> (HTV, hauswirtschaftliches Personal) und <b>Hausmeister</b> (HTV, haustechnisches Personal): keine Regenerations- und keine Umwandlungstage. Die App blendet sie aus.</li>
+  <li><b>Verwaltung</b> (laut Arbeitsvertrag/HTV): ebenfalls keine Regenerations- und Umwandlungstage. Bei wenigen Arbeitstagen rechnet die App den Urlaub anteilig. Unter 15 Wochenstunden nennt die Betriebsvereinbarung keine Grenzen für das Zeitkonto, deshalb zeigt die App dann keine an.</li>
+</ul>
+<p class="muted">Im FAQ der App erscheinen ebenfalls nur die Fragen für deinen Bereich, unter dem Thema „Arbeitsbereich“.</p>
 
 <h2 id="stempeln">4. Ein- und ausstempeln</h2>
 <ul>
@@ -112,9 +123,10 @@
 <h2 id="nachtragen">5. Zeiten nachtragen oder korrigieren</h2>
 <p>Einstempeln vergessen? Öffne <b>Auswertung</b> → <b>Verlauf</b> oder <b>Dienstplan</b> und tippe auf den Tag. Dort trägst du Kommen, Gehen und Pausen ein oder änderst sie. Du kannst auch eine <b>Notiz</b> zum Tag schreiben, z. B. warum es länger wurde.</p>
 
-<h2 id="abwesenheit">6. Urlaub, krank, Fortbildung</h2>
-<p>Für <b>heute</b>: Auf <b>Heute</b> tippst du auf „Abwesend“ und wählst den Grund, z. B. Urlaub, krank, Regenerationstag oder Fortbildung. Für <b>andere Tage</b>: unter <b>Auswertung</b> → <b>Verlauf</b> oder unter <b>Dienstplan</b> den Tag antippen und dort die Abwesenheit wählen.</p>
+<h2 id="abwesenheit">6. Urlaub, krank, Kind krank, Fortbildung</h2>
+<p>Für <b>heute</b>: Auf <b>Heute</b> tippst du auf „Abwesend“ und wählst den Grund, z. B. Urlaub, krank oder Fortbildung (Regenerations- und Umwandlungstage nur, wenn sie für dich gelten). Für <b>andere Tage</b>: unter <b>Auswertung</b> → <b>Verlauf</b> oder unter <b>Dienstplan</b> den Tag antippen und dort die Abwesenheit wählen.</p>
 <p>Die App schreibt dir dafür die passende Zeit gut. Fortbildungen und Seminare zählen als Arbeitszeit. Eine Liste aller Abwesenheiten des Jahres findest du unter <b>Auswertung</b> → <b>Übersicht</b>.</p>
+<p><b>Kind krank</b>: Ist dein Kind unter 12 krank, wählst du „Kind krank“. Du bekommst dafür unbezahlt frei, die Krankenkasse zahlt Kinderkrankengeld. Dein Zeitkonto bleibt an dem Tag gleich; musst du während des Dienstes nach Hause, zählt die schon gearbeitete Zeit. Ab dem 1. Tag brauchst du eine ärztliche Bescheinigung: Sobald du sie hast, schalte „Ärztliche Bescheinigung liegt vor“ ein. Damit die App deine Kinderkrankentage mitzählt, trag unter ⋮ → „Einstellungen“ → „Zeitkonto &amp; Urlaub“ die Zahl deiner Kinder unter 12 ein (2026: 15 Tage pro Kind, ab 2027 nach heutigem Gesetz 10). Bei mehreren Kindern wählst du am Tag, für welches Kind er ist; die App zählt dann pro Kind. Mehr dazu im FAQ unter „Abwesenheiten“.</p>
 <h3 id="resturlaub">Resturlaub aus dem Vorjahr</h3>
 <p>Hast du Urlaub aus dem Vorjahr übrig, trägst du ihn unter ⋮ → „Einstellungen“ → „Zeitkonto &amp; Urlaub“ bei <b>Resturlaub aus …</b> ein und tippst auf „Speichern“. Am Jahresende überträgt die App deinen Rest selbst ins nächste Jahr, wenn das ganze Jahr in der App erfasst ist. Nennt dein Arbeitgeber einen anderen Wert, trägst du ihn einfach ein.</p>
 <ul>
