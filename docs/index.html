@@ -59,6 +59,7 @@
   <li><a href="#sicherung">Datensicherung</a></li>
   <li><a href="#updates">Updates</a></li>
   <li><a href="#feedback">Feedback und Hilfe</a></li>
+  <li><a href="#datenschutz">Datenschutz</a></li>
 </ol>
 </nav>
 
@@ -187,8 +188,10 @@
 <ol>
   <li>Öffne ⋮ → <b>Einstellungen</b> → <b>Datensicherung &amp; Sicherheit</b> → <b>Ordner wählen und sichern</b>.</li>
   <li>Wähle einen Ordner. Am sichersten ist ein <b>Cloud-Ordner</b> (z. B. Google Drive, OneDrive, Nextcloud), dann liegt die Sicherung nicht nur auf dem Handy.</li>
-  <li>Die App legt dort jeden Tag eine Datei <i>Arbeitszeit-Sicherung-Datum.zip</i> ab und behält die letzten 30.</li>
+  <li>Danach fragt die App, ob du die Sicherung mit einem <b>Passwort</b> schützen willst. Das ist dringend empfohlen, vor allem bei einem Cloud-Ordner. Schreib das Passwort gut auf: Ohne Passwort lässt sich die Sicherung nicht öffnen, auch von dir nicht.</li>
+  <li>Die App legt dort jeden Tag eine Sicherungsdatei ab (mit Passwort endet sie auf <i>.enc</i>, sonst auf <i>.zip</i>) und behält die letzten 30.</li>
 </ol>
+<p><b>Wichtig:</b> Ins Google-Konto sichert die App absichtlich nicht, weil darin auch Krank-Tage stehen. Ohne eigenen Sicherungsordner sind deine Daten bei einem Defekt oder Handywechsel weg.</p>
 <p><b>Wiederherstellen</b> (z. B. auf einem neuen Handy): App installieren → ⋮ → „Einstellungen“ → „Datensicherung &amp; Sicherheit“ → „Sicherung wiederherstellen“ → neueste Datei wählen. Achtung: Die Daten in der App werden dabei durch die Sicherung ersetzt.</p>
 <p>Im selben Bereich kannst du die <b>App-Sperre</b> einschalten. Dann fragt die App beim Öffnen nach PIN, Muster oder Fingerabdruck deines Handys.</p>
 
@@ -201,6 +204,20 @@
 <p>Fehler gefunden oder eine Idee? Tippe auf <b>Heute</b> auf <b>Feedback</b> (oder unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“). Es öffnet sich deine Mail-App mit einer vorbereiteten Mail. Oder schreib direkt an <a href="mailto:feedback@tejkl.app">feedback@tejkl.app</a>.</p>
 <p>Fragen zu Pausen, Urlaub, Krankheit oder Zeitkonto beantwortet die <b>FAQ</b> in der App (⋮ → „FAQ“), mit Quelle zum Nachlesen. Eine Kurzfassung dieser Anleitung findest du unter ⋮ → „Anleitung“.</p>
 
+<h2 id="datenschutz">15. Datenschutz</h2>
+<p><b>Kurz gesagt:</b> Deine Daten bleiben auf deinem Handy. Es gibt kein Konto, keinen Server, keine Werbung und keine Statistik. Auch der Entwickler sieht nichts davon.</p>
+<ul>
+  <li><b>Was die App speichert, nur auf deinem Handy:</b> Arbeitszeiten und Pausen, Dienstplan (nur deine eigene Zeile), Abwesenheiten wie Urlaub, krank und Kind krank, Notizen, Fahrten und Auslagen mit Belegen (Fotos oder PDFs), deine Unterschrift für den Stundenzettel und deine Einstellungen (z. B. Name, Wochenstunden, Wohnadresse und Kennzeichen für die Reisekosten, Anzahl der Kinder für Kind krank). Importierte PDFs werden nur gelesen und nicht gespeichert. Standort und Kontakte nutzt die App nicht.</li>
+  <li><b>Gesundheitsdaten:</b> Krank- und Kind-krank-Tage gelten als Gesundheitsdaten und sind besonders schützenswert. Die App speichert deshalb keine Krankschreibungen oder ärztlichen Bescheinigungen, sondern nur ein Häkchen, ob sie vorliegen. Tipp: App-Sperre einschalten und die Sicherung mit Passwort schützen.</li>
+  <li><b>Keine Google-Sicherung:</b> Die App ist von der automatischen Sicherung ins Google-Konto ausgenommen. Beim Umzug auf ein neues Handy direkt von Handy zu Handy (Kabel oder WLAN) können Zeiten und Einstellungen mitkommen. Am sichersten ist die eigene <a href="#sicherung">Datensicherung</a>.</li>
+  <li><b>Datensicherung:</b> Nur wenn du einen Ordner wählst, legt die App dort täglich und vor Updates eine Sicherungsdatei ab. Darin stecken alle oben genannten Daten, auch Belege und Unterschrift. Liegt der Ordner in einer Cloud, gelten deren Bedingungen. Mit Passwort sind die Sicherungen verschlüsselt und auch für den Cloud-Anbieter nicht lesbar.</li>
+  <li><b>Internet:</b> (1) Suche nach Updates bei GitHub (GitHub Inc., USA). GitHub erhält dabei technisch bedingt deine IP-Adresse, Inhalte aus der App werden nicht gesendet. Abschaltbar unter ⋮ → „Einstellungen“ → „App, Updates &amp; Feedback“. (2) Texterkennung beim Übernehmen von Stundenzetteln per Foto: Die Erkennung läuft auf dem Handy, Foto und Text verlassen es nicht. Die App nutzt dafür die Google-Bibliothek ML Kit. Laut Google sendet sie allgemeine Nutzungs- und Diagnosedaten (z. B. Gerätetyp, App-Version, Leistungswerte) an Google.</li>
+  <li><b>Teilen:</b> Verschickst oder druckst du einen Stundenzettel oder eine Reisekostenabrechnung, entscheidest du selbst, an wen er geht. Der Arbeitgeber bekommt nur, was du selbst verschickst.</li>
+  <li><b>App-Sperre:</b> Fingerabdruck, Gesicht und PIN prüft Android selbst. Die App erfährt nur, ob das Entsperren geklappt hat. Mit App-Sperre sind auch Bildschirmfotos und die Vorschau in der App-Übersicht gesperrt.</li>
+  <li><b>Feedback und Absturzberichte:</b> Stürzt die App ab, speichert sie einen technischen Fehlerbericht nur auf deinem Handy und fragt beim nächsten Start, ob du ihn per Mail schicken möchtest. Ohne dein Okay wird nichts gesendet. Feedback und Berichte gehen über deine eigene Mail-App an <a href="mailto:feedback@tejkl.app">feedback@tejkl.app</a>. Sie enthalten App-Version, Android-Version, Handymodell und beim Absturz die technische Fehlermeldung, aber keine Arbeitszeiten. Hängst du einen Screenshot an, achte darauf, dass keine Krank-Tage oder Namen zu sehen sind. Verantwortlich für diese Mails ist Philip Tejkl. Deine Mailadresse und die Mails werden nur zur Beantwortung und Fehlerbehebung genutzt, nicht weitergegeben und gelöscht, sobald sie erledigt sind.</li>
+  <li><b>Deine Rechte:</b> Du kannst jederzeit fragen, welche Mails von dir vorliegen, und ihre Löschung verlangen, und dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Alle Daten in der App löschst du, indem du die App deinstallierst.</li>
+</ul>
+
 <div class="box">
   <p><b>Bitte beachten:</b> Das ist eine Testversion. Erfasse deine Zeiten zur Sicherheit vorerst weiter wie bisher.</p>
 </div>
@@ -209,7 +226,7 @@
   <p>Privates, nicht-kommerzielles Projekt von Philip Tejkl. Nicht vom Arbeitgeber und nicht vom Betriebsrat. Alle Angaben ohne Gewähr; maßgeblich sind Tarifvertrag, Betriebsvereinbarung und Arbeitszeitgesetz.</p>
   <p><b>Entstehung mit KI:</b> Idee, Konzept, Anforderungen und Tests stammen von Philip Tejkl. Den Programmcode hat zum größten Teil die KI Claude (von Anthropic) geschrieben, im Auftrag und nach den Vorgaben von Philip Tejkl.</p>
   <p><a href="https://github.com/Soil58/Arbeitszeit-Download/blob/main/LICENSE">Nutzungsbedingungen</a> · Impressum: Philip Tejkl, <a href="mailto:impressum@tejkl.app">impressum@tejkl.app</a></p>
-  <p>Datenschutz: Diese Seite wird von GitHub Pages (GitHub Inc., USA) bereitgestellt; GitHub verarbeitet dabei technisch bedingt deine IP-Adresse. Die Seite selbst setzt keine Cookies und nutzt keine Statistik.</p>
+  <p>Datenschutz dieser Seite: Sie wird von GitHub Pages (GitHub Inc., USA) bereitgestellt; GitHub verarbeitet dabei technisch bedingt deine IP-Adresse. Die Seite selbst setzt keine Cookies und nutzt keine Statistik. Zum Datenschutz der App siehe <a href="#datenschutz">Datenschutz</a>.</p>
 </footer>
 </main>
 </body>
